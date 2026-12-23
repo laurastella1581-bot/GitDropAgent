@@ -1,0 +1,1017 @@
+[
+  {
+    "time": "2026-12-22 14:38:00",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": "e64b871f05234fcc7021f8d21de89ff153879377\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 14:38:11",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": "e64b871f05234fcc7021f8d21de89ff153879377\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 14:38:38",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": "e64b871f05234fcc7021f8d21de89ff153879377\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 14:41:09",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:09",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-22 14:41:09",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:09",
+    "repo": "local_repo",
+    "cmd": "git config user.name laurastella1581-bot",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:41:09",
+    "repo": "local_repo",
+    "cmd": "git config user.email 280896498+laurastella1581-bot@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:35",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:35",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:36",
+    "repo": "local_repo",
+    "cmd": "git add -- main_1 test/main_2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:36",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] main_1, test/main_2 수정 (2026-12-22 14:48:36)",
+    "ok": true,
+    "msg": "[main (root-commit) e4a7ce4] [agent] main_1, test/main_2 수정 (2026-12-22 14:48:36)\n 2 files changed, 1 insertion(+)\n create mode 100644 main_1\n create mode 100644 test/main_2"
+  },
+  {
+    "time": "2026-12-22 14:48:55",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 14:50:35",
+    "repo": "local_repo",
+    "cmd": "git add -- main_11",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:50:35",
+    "repo": "local_repo",
+    "cmd": "git commit -m 두번째 신규파일",
+    "ok": true,
+    "msg": "[main 817791c] 두번째 신규파일\n 1 file changed, 1 insertion(+)\n create mode 100644 main_11"
+  },
+  {
+    "time": "2026-12-22 14:50:37",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   e4a7ce4..817791c  main -> main"
+  },
+  {
+    "time": "2026-12-22 14:52:25",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 14:52:49",
+    "repo": "local_repo",
+    "cmd": "git add -- main_1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:52:56",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-22 14:57:01",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:58:43",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:48",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:01:11",
+    "repo": "local_repo",
+    "cmd": "git add -- test/main_2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:01:37",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:01:39",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:07:51",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch1",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch1' on GitHub by visiting:        \nremote:      https://github.com/laurastella1581-bot/remote_repo/pull/new/branch1        \nremote: \nTo https://github.com/laurastella1581-bot/remote_repo\n * [new branch]      branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-22 15:09:27",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:09:27",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit branch1",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 15:12:23",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:12:31",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:27:26",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:33:06",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 16:05:14",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/laurastella1581-bot/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-22 16:05:14",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:14",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:14",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:15",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:15",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:05:15",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at ae65df1 read.md"
+  },
+  {
+    "time": "2026-12-22 16:05:15",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:15",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main a330b3b] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:05:17",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   ae65df1..a330b3b  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:26:56",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:57",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:57",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:26:57",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at a330b3b 팀원 : README.md 수정"
+  },
+  {
+    "time": "2026-12-22 16:26:57",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:57",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 23c79cc] 팀원 : README.md 수정\n 1 file changed, 2 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:26:58",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   a330b3b..23c79cc  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:32:47",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:32:47",
+    "repo": "local_repo",
+    "cmd": "git commit -m 3번작업자_나",
+    "ok": true,
+    "msg": "[main 25e200a] 3번작업자_나\n 1 file changed, 4 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 16:32:55",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/laurastella1581-bot/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart"
+  },
+  {
+    "time": "2026-12-22 16:33:17",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:34:46",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:03",
+    "repo": "local_repo",
+    "cmd": "git merge --abort",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:12",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/laurastella1581-bot/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart"
+  },
+  {
+    "time": "2026-12-22 16:35:17",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:35:58",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:36:01",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 1476295] Merge branch 'main' of https://github.com/laurastella1581-bot/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:36:07",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   23c79cc..1476295  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:39:01",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:39:01",
+    "repo": "local_repo",
+    "cmd": "git commit -m 충돌후 해결코드4",
+    "ok": true,
+    "msg": "[main 47f0334] 충돌후 해결코드4\n 1 file changed, 4 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 16:39:05",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   1476295..47f0334  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:39:20",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:21:17",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:28:40",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:28:40",
+    "repo": "local_repo",
+    "cmd": "git commit -m 파일정리_에이전트",
+    "ok": true,
+    "msg": "[main 947ab8a] 파일정리_에이전트\n 1 file changed, 48 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 17:28:42",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   f624f13..947ab8a  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:31:56",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:57",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n   23c79cc..947ab8a  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 17:31:57",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:31:57",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 947ab8a 파일정리_에이전트"
+  },
+  {
+    "time": "2026-12-22 17:31:57",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:31:57",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": false,
+    "msg": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean"
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 947ab8a 파일정리_에이전트"
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:32:33",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : kim.txt 수정",
+    "ok": true,
+    "msg": "[main 15fc3ad] 팀원 : kim.txt 수정\n 1 file changed, 5 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:32:35",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   947ab8a..15fc3ad  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:37:03",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:39:20",
+    "repo": "local_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:39:20",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] kim.txt 수정 (2026-12-22 17:39:20)",
+    "ok": true,
+    "msg": "[main b3300aa] [agent] kim.txt 수정 (2026-12-22 17:39:20)\n 1 file changed, 5 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:39:22",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   15fc3ad..b3300aa  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:39:34",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:39:35",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n   15fc3ad..b3300aa  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 17:39:35",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:39:35",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at b3300aa [agent] kim.txt 수정 (2026-12-22 17:39:20)"
+  },
+  {
+    "time": "2026-12-22 17:39:35",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:39:35",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 02e3e8e] 팀원 : README.md 수정\n 1 file changed, 3 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 17:39:36",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   b3300aa..02e3e8e  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:40:00",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:40:01",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:40:01",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:40:01",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 02e3e8e 팀원 : README.md 수정"
+  },
+  {
+    "time": "2026-12-22 17:40:01",
+    "repo": "teammate_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:40:01",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : kim.txt 수정",
+    "ok": true,
+    "msg": "[main 7afa918] 팀원 : kim.txt 수정\n 1 file changed, 3 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:40:03",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   02e3e8e..7afa918  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:40:39",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:41:16",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 7afa918 팀원 : kim.txt 수정"
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "teammate_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:41:17",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : kim.txt 수정",
+    "ok": true,
+    "msg": "[main 408cd91] 팀원 : kim.txt 수정\n 1 file changed, 2 insertions(+), 2 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 17:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   7afa918..408cd91  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:42:07",
+    "repo": "local_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:42:07",
+    "repo": "local_repo",
+    "cmd": "git commit -m 22",
+    "ok": true,
+    "msg": "[main 2f103a1] 22\n 1 file changed, 4 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 17:42:12",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/laurastella1581-bot/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart"
+  },
+  {
+    "time": "2026-12-22 17:42:18",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:42:41",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:42:42",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:42:42",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 17:42:42",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 408cd91 팀원 : kim.txt 수정"
+  },
+  {
+    "time": "2026-12-22 17:42:42",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:42:42",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 917c1a9] 팀원 : README.md 수정\n 1 file changed, 4 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 17:42:44",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   408cd91..917c1a9  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:44:55",
+    "repo": "local_repo",
+    "cmd": "git add -- kkm.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:44:55",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] kkm.txt 수정 (2026-12-22 17:44:55)",
+    "ok": true,
+    "msg": "[main 2ff5826] [agent] kkm.txt 수정 (2026-12-22 17:44:55)\n 1 file changed, 2 insertions(+)\n create mode 100644 kkm.txt"
+  },
+  {
+    "time": "2026-12-22 17:45:03",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/laurastella1581-bot/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart"
+  },
+  {
+    "time": "2026-12-22 17:45:06",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:50:11",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md main_1 main_11 test/main_2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:50:12",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] README.md, main_1, main_11, test/main_2 수정 (2026-12-22 17:50:11)",
+    "ok": true,
+    "msg": "[main ee67fca] [agent] README.md, main_1, main_11, test/main_2 수정 (2026-12-22 17:50:11)\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 17:50:43",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/laurastella1581-bot/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart"
+  },
+  {
+    "time": "2026-12-22 17:50:47",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:50:55",
+    "repo": "local_repo",
+    "cmd": "git add -- kim.txt",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:50:55",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 0624d41] Merge branch 'main' of https://github.com/laurastella1581-bot/remote_repo"
+  },
+  {
+    "time": "2026-12-22 17:51:00",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/laurastella1581-bot/remote_repo\n   ebe9f4d..0624d41  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:59:02",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/laurastella1581-bot/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:59:34",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ae65df18ca725bbb36538e77852e3d1e22036b5f\trefs/heads/branch1\n06cb779c6bb1b5ca9657f37af99b5c91404025ce\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 18:02:30",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ae65df18ca725bbb36538e77852e3d1e22036b5f\trefs/heads/branch1\n06cb779c6bb1b5ca9657f37af99b5c91404025ce\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 18:08:25",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/White-Panther-BBU/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo'..."
+  },
+  {
+    "time": "2026-12-22 18:08:25",
+    "repo": "local_repo",
+    "cmd": "git config user.name laurastella1581-bot",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 18:08:25",
+    "repo": "local_repo",
+    "cmd": "git config user.email 280896498+laurastella1581-bot@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 09:34:53",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 09:34:53",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "ae65df18ca725bbb36538e77852e3d1e22036b5f\trefs/heads/branch1\n06cb779c6bb1b5ca9657f37af99b5c91404025ce\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-23 16:13:46",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/laurastella1581-bot/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:46",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-23 16:13:46",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/laurastella1581-bot/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:46",
+    "repo": "local_repo",
+    "cmd": "git config user.name laurastella1581-bot",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:46",
+    "repo": "local_repo",
+    "cmd": "git config user.email 280896498+laurastella1581-bot@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:50",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/laurastella1581-bot/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:51",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 16:13:55",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  }
+]
